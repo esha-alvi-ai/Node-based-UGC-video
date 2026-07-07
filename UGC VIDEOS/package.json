@@ -1,0 +1,22 @@
+{
+    "name": "skincare-node-video",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+      "start": "remotion studio",
+      "build": "remotion render NodeWorkflowVideo out/node-workflow-video.mp4",
+      "render": "remotion render NodeWorkflowVideo out/node-workflow-video.mp4",
+      "upgrade": "remotion upgrade"
+    },
+    "dependencies": {
+      "@remotion/cli": "latest",
+      "remotion": "latest",
+      "react": "latest",
+      "react-dom": "latest"
+    },
+    "devDependencies": {
+      "@types/react": "latest",
+      "@types/react-dom": "latest",
+      "typescript": "latest"
+    }
+  }
