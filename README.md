@@ -5,6 +5,7 @@ This project demonstrates a node-based AI creative workflow for generating a ski
 The workflow shows how an original product image can be transformed into multiple campaign assets through structured prompt nodes, generated visual outputs, motion planning, and a final ad frame.
 
 ![Anua Serum Node Workflow](./anua_serum_node_workflow_v2.png)
+![Uploading anua_serum_node_workflow_v2.png…]()
 
 ## Workflow Overview
 
